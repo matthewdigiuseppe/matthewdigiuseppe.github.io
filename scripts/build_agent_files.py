@@ -314,6 +314,7 @@ class MiniMarkdown(HTMLParser):
         text = re.sub(r"\n[ \t]+", "\n", text)
         text = re.sub(r"\*\* +", "** ", re.sub(r"- +\*\*", "- **", text))
         text = re.sub(r"\s+ — ", " — ", text)
+        text = re.sub(r"^- — ", "- ", text, flags=re.M)  # list item that opens with a <p>
         return re.sub(r"\n{3,}", "\n\n", text).strip()
 
 
@@ -394,6 +395,7 @@ def llms_full(page, papers):
     summary = section_markdown(page, r'<div class="hero-summary">', r"</section>")
     projects = section_markdown(page, r'<div class="research-highlight">', r'<div class="publication-categories">')
     teaching = section_markdown(page, r'<section id="teaching" class="teaching">', r"</section>")
+    engagement = section_markdown(page, r'<section id="engagement" class="engagement">', r"</section>")
     contact = section_markdown(page, r'<section id="contact" class="contact">', r"</section>")
     parts = [
         "# Matthew DiGiuseppe — the whole site as text",
@@ -422,6 +424,8 @@ def llms_full(page, papers):
         "\n\n".join(paper_entry(p, True) for p in ordered(papers, "Published Articles")),
         "",
         teaching,
+        "",
+        engagement,
         "",
         contact,
         "",
