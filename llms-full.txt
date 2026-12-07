@@ -502,6 +502,26 @@ An introductory lecture on the capabilities and limitations of large language mo
 - **Introduction to World Politics** — 2010
 - **International Political Economy** — 2009
 
+## Public Engagement & Talks
+
+### Commentary & Media
+- December 2026 — [Matching the MATCH Act: Pros and Cons of Europe Stepping In to Defend ASML](https://www.bruegel.org/first-glance/matching-match-act-pros-and-cons-europe-stepping-defend-asml) — Bruegel, First Glance (with Jordan Becker)
+- 2022 — [Russia Faces Its First Default since 1918: Here’s How It Could Complicate Putin’s Ability to Wage War in Ukraine](https://theconversation.com/russia-faces-first-foreign-default-since-1918-heres-how-it-could-complicate-putins-ability-to-wage-war-in-ukraine-181139) — The Conversation
+- 2018 — [How Debt Finance Leads to War and Defense Spending](https://www.niskanencenter.org/episode-15-how-debt-finance-leads-to-war-and-defense-spending/) — Guest, Niskanen Center’s Science of Politics podcast, Episode 15
+
+### Invited Talks
+- December 2026 — TaDa Speaker Series — University of Salzburg
+- December 2026 — ISGA Series: Agentic AI — Institute of Security and Global Affairs, Leiden University
+- November 2026 · Keynote — [Politics in the Age of GenAI: Opportunities and Threats of Agentic AI for Political Science Graduates](https://www.matthewdigiuseppe.com/slides/leuven-keynote/) — KU Leuven
+- September 2026 — [Agentic AI in Social Science Research: From Annotators to Autonomous Pipelines](https://www.matthewdigiuseppe.com/Agentic_AI_SS_Research_May2026.pdf) — School of Social Sciences, University of Manchester
+- May 2026 — Agentic AI in Social Science Research: From Annotators to Autonomous Pipelines — University of Glasgow
+- July 2023 — Bottom-Up Sovereign Debt Preferences — Politics of Finance Conference, Technical University of Munich
+- February 2022 — Military Expenditure, External Threats and Fiscal Consolidation: A Survey Experiment in Italy (with Alessia Aspide and Jordan M. Becker) — NATO Strategic Concept Conference, U.S. Military Academy, West Point
+- 2020 — Banking on Conflict: Funding Military Might with Unwitting Lenders — Department of Government Speaker Series, University of Essex
+- 2016 — Divided Government, Sovereign Finance, and Government Survival in Democracies (with Patrick Shea) — The Political Economy of Risk Conference, University of Houston
+- 2015 — Divided Government, Sovereign Finance, and Government Survival in Democracies (with Patrick Shea) — Politics of Government Revenue Conference, Princeton University
+- 2015 — The Politics of Debt Restructuring: Institutions, Preferences, and Creditor Losses (with Patrick Shea) — University of Memphis
+
 ## Contact
 
 mdigiuseppe at gmail dot com
