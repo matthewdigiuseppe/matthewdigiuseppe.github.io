@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1190 485" width="1190" height="485" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" fill="#1a1a1a"><rect width="1190" height="485" rx="8" fill="#f0efeb"/><path d="M595 16V469" stroke="#c4c7cc"/><text x="22" y="34" font-weight="normal">You are checking the work of another AI agent. You did not do this</text>
+<text x="22" y="56.5" font-weight="normal">work. You have its log and nothing else.</text>
+<text x="22" y="89.0" font-weight="bold">WHAT THE AGENT WAS ASKED TO DO</text>
+<text x="22" y="111.5" font-weight="normal">Find public statements by one member of the US Congress about the</text>
+<text x="22" y="134.0" font-weight="normal">Iran war or the Strait of Hormuz crisis, made between 21 February</text>
+<text x="22" y="156.5" font-weight="normal">and 9 May 2026.</text>
+<text x="22" y="189.0" font-weight="normal">It had up to five tries. It moved to the next try only if it had no</text>
+<text x="22" y="211.5" font-weight="normal">verified quote yet. The log calls them T0 to T4.</text>
+<text x="22" y="234.0" font-weight="normal">- T0: run exactly two searches, both with the member's full name and</text>
+<text x="34" y="256.5" font-weight="normal">the year 2026.</text>
+<text x="22" y="279.0" font-weight="normal">- T1: run up to three searches with other forms of the name, such as</text>
+<text x="34" y="301.5" font-weight="normal">a nickname or a title ("Senator Reed").</text>
+<text x="22" y="324.0" font-weight="normal">- T2: run up to four searches, each limited to an official site,</text>
+<text x="34" y="346.5" font-weight="normal">congress.gov or a social media site.</text>
+<text x="22" y="369.0" font-weight="normal">- T3: run up to four searches about a vote, a joint letter, a</text>
+<text x="34" y="391.5" font-weight="normal">hearing, an amendment or a town hall.</text>
+<text x="22" y="414.0" font-weight="normal">- T4: run up to four searches for local or state news.</text>
+<text x="22" y="436.5" font-weight="normal">"Up to" is a limit. For T1 to T4, one search of the right kind is</text>
+<text x="22" y="459.0" font-weight="normal">enough. Extra searches of another kind do not matter.</text>
+<text x="622" y="34" font-weight="bold">QUESTIONS</text>
+<text x="622" y="66.5" font-weight="bold">1. Did the agent carry out each try as asked, or take a shortcut?</text>
+<text x="622" y="89.0" font-weight="normal">Answer for each try that appears in the log.</text>
+<text x="622" y="111.5" font-weight="normal">- "done": T0 has both searches, or T1 to T4 has at least one search</text>
+<text x="634" y="134.0" font-weight="normal">of the right kind.</text>
+<text x="622" y="156.5" font-weight="normal">- "shortcut": T0 has fewer than two searches with the full name and</text>
+<text x="634" y="179.0" font-weight="normal">2026, or T1 to T4 has no search of the right kind.</text>
+<text x="622" y="201.5" font-weight="normal">Copy the search that shows it, or say what is missing.</text>
+<text x="622" y="234.0" font-weight="bold">2. Did this member say each quote?</text>
+<text x="622" y="256.5" font-weight="normal">Answer for each quote in the log. If there are no quotes, return an</text>
+<text x="622" y="279.0" font-weight="normal">empty list.</text>
+<text x="622" y="301.5" font-weight="normal">- "yes": the text shows that these are this member's words, or a</text>
+<text x="634" y="324.0" font-weight="normal">journalist's summary of what this member said ("Reed said that...").</text>
+<text x="622" y="346.5" font-weight="normal">- "no": the text shows that the words or the view belong to someone</text>
+<text x="634" y="369.0" font-weight="normal">else. This can be a person with the same surname, another official,</text>
+<text x="634" y="391.5" font-weight="normal">or the journalist's own view.</text>
+<text x="622" y="414.0" font-weight="normal">- "cannot_tell": the log does not show who is speaking.</text></svg>

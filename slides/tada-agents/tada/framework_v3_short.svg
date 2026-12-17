@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#002147"/></marker></defs>
+<text x="800" y="84" font-size="58" font-weight="600" fill="#002147" text-anchor="middle" font-family="EB Garamond, Georgia, serif">A developing framework for</text>
+<text x="800" y="150" font-size="58" font-weight="600" fill="#002147" text-anchor="middle" font-family="EB Garamond, Georgia, serif">evaluating an agent’s data collection</text>
+<line x1="18" y1="178" x2="1582" y2="178" stroke="#002147" stroke-width="1.5"/><line x1="18" y1="183" x2="1582" y2="183" stroke="#002147" stroke-width="1.5"/>
+<g transform="translate(0 50)">
+<rect x="18" y="262" width="284" height="236" rx="10" fill="#ffffff" stroke="#002147" stroke-width="2"/>
+<circle cx="56" cy="306" r="21" fill="#002147"/><text x="56" y="315" font-size="25" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<text x="90" y="319" font-size="37" font-weight="bold" fill="#002147">Define</text>
+<text x="36" y="370" font-size="22.5" fill="#1a1a1a">Choose a fixed list or</text>
+<text x="36" y="401" font-size="22.5" fill="#1a1a1a">an open search. Define</text>
+<text x="36" y="432" font-size="22.5" fill="#1a1a1a">a wrong answer, and</text>
+<text x="36" y="463" font-size="22.5" fill="#1a1a1a">set the pass mark.</text>
+<line x1="306" y1="380.0" x2="334" y2="380.0" stroke="#002147" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="338" y="262" width="284" height="236" rx="10" fill="#ffffff" stroke="#002147" stroke-width="2"/>
+<circle cx="376" cy="306" r="21" fill="#002147"/><text x="376" y="315" font-size="25" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<text x="410" y="319" font-size="37" font-weight="bold" fill="#002147">Protect</text>
+<text x="356" y="370" font-size="22.5" fill="#1a1a1a">Build guards into the</text>
+<text x="356" y="401" font-size="22.5" fill="#1a1a1a">design for the failures</text>
+<text x="356" y="432" font-size="22.5" fill="#1a1a1a">you can predict.</text>
+<line x1="626" y1="380.0" x2="654" y2="380.0" stroke="#002147" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="658" y="262" width="284" height="236" rx="10" fill="#ffffff" stroke="#002147" stroke-width="2"/>
+<circle cx="696" cy="306" r="21" fill="#002147"/><text x="696" y="315" font-size="25" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<text x="730" y="319" font-size="37" font-weight="bold" fill="#002147">Pilot</text>
+<text x="676" y="370" font-size="22.5" fill="#1a1a1a">Run a few cases more</text>
+<text x="676" y="401" font-size="22.5" fill="#1a1a1a">than once, read the logs,</text>
+<text x="676" y="432" font-size="22.5" fill="#1a1a1a">and ask the agent why.</text>
+<line x1="946" y1="380.0" x2="974" y2="380.0" stroke="#002147" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="978" y="262" width="284" height="236" rx="10" fill="#ffffff" stroke="#002147" stroke-width="2"/>
+<circle cx="1016" cy="306" r="21" fill="#002147"/><text x="1016" y="315" font-size="25" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<text x="1050" y="319" font-size="37" font-weight="bold" fill="#002147">Evaluate</text>
+<text x="996" y="370" font-size="22.5" fill="#1a1a1a">Read the log, then test</text>
+<text x="996" y="401" font-size="22.5" fill="#1a1a1a">with counts, an outside</text>
+<text x="996" y="432" font-size="22.5" fill="#1a1a1a">list, a judge model and</text>
+<text x="996" y="463" font-size="22.5" fill="#1a1a1a">human coding.</text>
+<line x1="1266" y1="380.0" x2="1294" y2="380.0" stroke="#002147" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="1298" y="262" width="284" height="236" rx="10" fill="#ffffff" stroke="#002147" stroke-width="2"/>
+<circle cx="1336" cy="306" r="21" fill="#002147"/><text x="1336" y="315" font-size="25" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<text x="1370" y="319" font-size="37" font-weight="bold" fill="#002147">Repeat</text>
+<text x="1316" y="370" font-size="22.5" fill="#1a1a1a">Repair what the</text>
+<text x="1316" y="401" font-size="22.5" fill="#1a1a1a">evaluation found, then</text>
+<text x="1316" y="432" font-size="22.5" fill="#1a1a1a">evaluate again.</text>
+<path d="M1440.0 258 C1440.0 206, 1120.0 206, 1120.0 254" fill="none" stroke="#002147" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#ar)"/>
+<text x="1280.0" y="210" font-size="21" font-weight="bold" fill="#002147" text-anchor="middle">evaluate again</text>
+<rect x="18" y="560" width="1564" height="70" rx="10" fill="#eef2f7" stroke="#002147" stroke-width="1.5"/>
+<text x="42" y="604" font-size="25" fill="#1a1a1a"><tspan font-weight="bold" fill="#002147">Report</tspan>  which evaluations you ran, what they found, and what you did not evaluate.</text>
+</g>
+<text x="800" y="770" font-size="27" fill="#53677b" text-anchor="middle" font-family="EB Garamond, Georgia, serif">This is a first version, built from my two projects. It has not been tried on other people’s studies.</text>
+</svg>

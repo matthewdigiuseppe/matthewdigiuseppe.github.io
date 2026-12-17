@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><defs><marker id="a-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8f98"/></marker><marker id="a-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b2182b"/></marker></defs><rect width="1600" height="900" fill="#f7f5ef"/><text x="45" y="70" font-size="40" font-weight="bold" fill="#1a1a1a" text-anchor="start">Later steps lost more laws and kept the earlier errors</text>
+<text x="45" y="108" font-size="22" font-weight="normal" fill="#5f6368" text-anchor="start">Steps 5–8 of 8: what went wrong at each step</text>
+<text x="45" y="144" font-size="22" font-weight="bold" fill="#b2182b" text-anchor="start">Between steps 4 and 5: 1,084 laws had been read but never reached the next step.</text>
+<text x="45" y="172" font-size="22" font-weight="bold" fill="#b2182b" text-anchor="start">17,451 Italian measures still came from the wrong version of the laws.</text>
+<rect x="45" y="190" width="358" height="124" rx="12" fill="#ffffff" stroke="#8a8f98" stroke-width="2"/>
+<text x="65" y="224" font-size="19" font-weight="normal" fill="#5f6368" text-anchor="start">Step 5</text>
+<rect x="231" y="202" width="158" height="30" rx="15" fill="#e8f0f8" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="310" y="223" font-size="17" font-weight="bold" fill="#1f4e79" text-anchor="middle">I decided: 9</text>
+<text x="65" y="264" font-size="26" font-weight="bold" fill="#1a1a1a" text-anchor="start">Group into measures</text>
+<text x="65" y="295" font-size="19" font-weight="normal" fill="#5f6368" text-anchor="start">Turn changes into measures</text>
+<rect x="45" y="340" width="358" height="416" rx="12" fill="#fbe9e9" stroke="#b2182b" stroke-width="3"/>
+<text x="65" y="374" font-size="15" font-weight="bold" fill="#b2182b" text-anchor="start">BIG ERROR MADE HERE</text>
+<text x="65" y="410" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">•</text>
+<text x="83" y="410" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">If one provision number was</text>
+<text x="83" y="437" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">wrong, the code threw away the</text>
+<text x="83" y="464" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">whole law. We lost 1,162 laws</text>
+<text x="83" y="491" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">this way.</text>
+<rect x="429" y="190" width="358" height="124" rx="12" fill="#ffffff" stroke="#8a8f98" stroke-width="2"/>
+<text x="449" y="224" font-size="19" font-weight="normal" fill="#5f6368" text-anchor="start">Step 6</text>
+<rect x="615" y="202" width="158" height="30" rx="15" fill="#e8f0f8" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="694" y="223" font-size="17" font-weight="bold" fill="#1f4e79" text-anchor="middle">I decided: 7</text>
+<text x="449" y="264" font-size="26" font-weight="bold" fill="#1a1a1a" text-anchor="start">Find the reason</text>
+<text x="449" y="295" font-size="19" font-weight="normal" fill="#5f6368" text-anchor="start">Search speeches for why</text>
+<rect x="429" y="340" width="358" height="416" rx="12" fill="#fdf3e1" stroke="#a86500" stroke-width="2"/>
+<text x="449" y="374" font-size="15" font-weight="bold" fill="#a86500" text-anchor="start">SMALLER ERROR MADE HERE</text>
+<text x="449" y="410" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">•</text>
+<text x="467" y="410" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">The first run never saw the</text>
+<text x="467" y="437" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">government’s own explanations.</text>
+<text x="467" y="464" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">For the UK in 2010 it had 13</text>
+<text x="467" y="491" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">documents, not 52.</text>
+<text x="449" y="531" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">•</text>
+<text x="467" y="531" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">It found a reason for 39% of</text>
+<text x="467" y="558" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">measures in English-speaking</text>
+<text x="467" y="585" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">countries, but only 17%</text>
+<text x="467" y="612" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">elsewhere.</text>
+<text x="449" y="652" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">•</text>
+<text x="467" y="652" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">It found only 22 austerity</text>
+<text x="467" y="679" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">measures for the UK in 2010 to</text>
+<text x="467" y="706" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">2012, when the government was</text>
+<text x="467" y="733" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">making large cuts.</text>
+<path d="M404 252H426" fill="none" stroke="#8a8f98" stroke-width="2.5"  marker-end="url(#a-gray)"/>
+<rect x="813" y="190" width="358" height="124" rx="12" fill="#ffffff" stroke="#8a8f98" stroke-width="2"/>
+<text x="833" y="224" font-size="19" font-weight="normal" fill="#5f6368" text-anchor="start">Step 7</text>
+<rect x="999" y="202" width="158" height="30" rx="15" fill="#e8f0f8" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="1078" y="223" font-size="17" font-weight="bold" fill="#1f4e79" text-anchor="middle">I decided: 2</text>
+<text x="833" y="264" font-size="26" font-weight="bold" fill="#1a1a1a" text-anchor="start">Second opinion</text>
+<text x="833" y="295" font-size="19" font-weight="normal" fill="#5f6368" text-anchor="start">Another AI evaluates the work</text>
+<rect x="813" y="340" width="358" height="416" rx="12" fill="#fdf3e1" stroke="#a86500" stroke-width="2"/>
+<text x="833" y="374" font-size="15" font-weight="bold" fill="#a86500" text-anchor="start">SMALLER ERROR MADE HERE</text>
+<text x="833" y="410" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">•</text>
+<text x="851" y="410" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">The second model agreed 96 to</text>
+<text x="851" y="437" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">99% of the time, so it caught</text>
+<text x="851" y="464" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">very little.</text>
+<path d="M788 252H810" fill="none" stroke="#8a8f98" stroke-width="2.5"  marker-end="url(#a-gray)"/>
+<rect x="1197" y="190" width="358" height="124" rx="12" fill="#ffffff" stroke="#8a8f98" stroke-width="2"/>
+<text x="1217" y="224" font-size="19" font-weight="normal" fill="#5f6368" text-anchor="start">Step 8</text>
+<rect x="1383" y="202" width="158" height="30" rx="15" fill="#e8f0f8" stroke="#1f4e79" stroke-width="1.5"/>
+<text x="1462" y="223" font-size="17" font-weight="bold" fill="#1f4e79" text-anchor="middle">I decided: 0</text>
+<text x="1217" y="264" font-size="26" font-weight="bold" fill="#1a1a1a" text-anchor="start">Build the final table</text>
+<text x="1217" y="295" font-size="19" font-weight="normal" fill="#5f6368" text-anchor="start">Join it all into the dataset</text>
+<rect x="1197" y="340" width="358" height="416" rx="12" fill="#fdf3e1" stroke="#a86500" stroke-width="2"/>
+<text x="1217" y="374" font-size="15" font-weight="bold" fill="#a86500" text-anchor="start">SMALLER ERROR MADE HERE</text>
+<text x="1217" y="410" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">•</text>
+<text x="1235" y="410" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">The final table was not</text>
+<text x="1235" y="437" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">rebuilt for 6 weeks, so we</text>
+<text x="1235" y="464" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">could not see what was fixed</text>
+<text x="1235" y="491" font-size="20" font-weight="normal" fill="#1a1a1a" text-anchor="start">or broken.</text>
+<path d="M1172 252H1194" fill="none" stroke="#8a8f98" stroke-width="2.5"  marker-end="url(#a-gray)"/>
+<path d="M8 252H42" fill="none" stroke="#b2182b" stroke-width="4"  marker-end="url(#a-red)"/>
+<path d="M14 806H1376.0V760" fill="none" stroke="#b2182b" stroke-width="2.5" stroke-dasharray="9 7" marker-end="url(#a-red)"/>
+<text x="45" y="792" font-size="20" font-weight="bold" fill="#1a1a1a" text-anchor="start">Bad text from step 2 affects these steps too</text>
+<text x="45" y="846" font-size="16" font-weight="normal" fill="#1f4e79" text-anchor="start">I decided: my logged decisions at that step. Of my 97, 71 sit at one step and 26 cover the whole line (scope, money, evaluation).</text>
+<text x="45" y="872" font-size="16" font-weight="normal" fill="#5f6368" text-anchor="start">Source: project error log, decision log and evaluation, 24 Sept – 6 Dec 2026</text></svg>
