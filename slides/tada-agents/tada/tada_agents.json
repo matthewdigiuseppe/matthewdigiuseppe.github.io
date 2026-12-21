@@ -1,0 +1,3765 @@
+{
+ "format": "modernslides",
+ "version": 2,
+ "meta": {
+  "title": "Agentic AI in Social Science Research: From Annotators to Autonomous Pipelines",
+  "theme": "oxford",
+  "author": "",
+  "date": "",
+  "footer": "",
+  "pageNumbers": true,
+  "logo": null
+ },
+ "assets": {},
+ "slides": [
+  {
+   "id": "opening",
+   "hidden": false,
+   "layout": "full",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 0,
+   "blocks": [
+    {
+     "type": "website",
+     "src": "hack3d_v3.html?v=2&v=4",
+     "poster": "",
+     "step": 0
+    }
+   ]
+  },
+  {
+   "id": "what-agent",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 4,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "What is an AI agent?",
+     "step": 0
+    },
+    {
+     "type": "columns",
+     "widths": [
+      11,
+      7
+     ],
+     "valign": "center",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "image",
+         "src": "agent_loop_v3.svg?v=1",
+         "caption": "",
+         "width": "100%",
+         "fit": "contain",
+         "focus": "center",
+         "step": 0
+        },
+        {
+         "type": "text",
+         "size": "small",
+         "content": "**Chatbots are now agents - you're using them even if you don't realise**",
+         "align": "center",
+         "step": 0
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "list",
+         "ordered": false,
+         "size": "normal",
+         "start": 1,
+         "progressive": true,
+         "items": [
+          {
+           "content": "A simple chatbot only answers a question."
+          },
+          {
+           "content": "An agent gets a goal and works towards it on its own.",
+           "step": 1
+          },
+          {
+           "content": "It chooses a tool, uses it, reads the result and decides what to do next.",
+           "step": 2
+          },
+          {
+           "content": "This can take thousands of steps, and each one can be saved in a log.",
+           "step": 3
+          },
+          {
+           "content": "**The harness** is the software around the model. It sets the tools, the rules and the log.",
+           "step": 4
+          }
+         ],
+         "step": 0
+        }
+       ]
+      }
+     ],
+     "step": 0
+    }
+   ]
+  },
+  {
+   "id": "no-guidelines",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 4,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "There are no established guidelines yet",
+     "step": 0
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "start": 1,
+     "progressive": true,
+     "size": "normal",
+     "items": [
+      {
+       "content": "There is advice on using LLMs to label text. None on using agents to collect data.",
+       "step": 0
+      },
+      {
+       "content": "Computer science has methods for testing agents, and I borrow some of them.",
+       "step": 1
+      },
+      {
+       "content": "Many of them were built for company chatbots and for agents that write code.",
+       "step": 2
+      },
+      {
+       "content": "There, it is often easy to evaluate the result: the order was cancelled, or the code runs. This rarely applies in open-ended tasks.",
+       "step": 3
+      }
+     ],
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "tiny",
+     "content": "Törnberg (2024), preprint. Yehudai et al. (2026), ACL Findings.",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "normal",
+     "content": "**This is in development.**",
+     "step": 4,
+     "align": "center"
+    }
+   ]
+  },
+  {
+   "id": "ra-job",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 4,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "How would I do this with research assistants?",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "normal",
+     "content": "**The job:** find every member of Congress's position on the Iran war.",
+     "step": 0
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "start": 1,
+     "progressive": true,
+     "size": "normal",
+     "items": [
+      {
+       "content": "Provide a list of the 538 members.",
+       "step": 0
+      },
+      {
+       "content": "Provide a fixed list of sources (Factiva).",
+       "step": 1
+      },
+      {
+       "content": "Provide a codebook and train them on a few cases.",
+       "step": 2
+      },
+      {
+       "content": "They return a spreadsheet.",
+       "step": 3
+      },
+      {
+       "content": "Intercoder reliability tests, spot checks.",
+       "step": 4
+      }
+     ],
+     "step": 0
+    }
+   ]
+  },
+  {
+   "id": "ra-agent",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 1,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "What changes with an agent?",
+     "step": 0
+    },
+    {
+     "type": "table",
+     "widths": [
+      2.2,
+      3,
+      3
+     ],
+     "headerRows": 1,
+     "headerCols": 0,
+     "columnAlign": [],
+     "rows": [
+      [
+       "",
+       "Research assistant",
+       "AI agent"
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**How broad can the corpus be?**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Usually a fixed list of sources, because reading takes time",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "A fixed list too, or an open search",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**What can I see of the work?**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Usually only the finished spreadsheet",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "A log of its searches and the pages it opened",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**What if a source cannot be opened?**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "They may tell me, or they may leave a blank",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "It may not tell me either, but the log records it. We know these blind spots for follow-up or adjustment",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**What does it cost to start again?**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Probably weeks of work",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Often hours, and a small bill",
+          "step": 0
+         }
+        ]
+       }
+      ]
+     ],
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "normal",
+     "content": "**I can use a much broader corpus, and I get a record of what was done.**",
+     "align": "center",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "agents-fail",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 1,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "How can agents fail?",
+     "step": 0
+    },
+    {
+     "type": "table",
+     "widths": [
+      2.2,
+      4.6
+     ],
+     "headerRows": 1,
+     "headerCols": 0,
+     "columnAlign": [],
+     "rows": [
+      [
+       "What goes wrong",
+       "Example"
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**They are not deterministic**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Ask twice and they may run different searches and give different answers",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**They miss things**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "A page will not open, so they move on without it",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**They get things wrong**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "They report last year's figure as this year's",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**They answer from memory**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "They use what they learned in training instead of searching",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**They take shortcuts**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "They are asked to fix the code, and they change the test instead",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**They do not tell you**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "They say the job is done when part of it failed",
+          "step": 0
+         }
+        ]
+       }
+      ]
+     ],
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "tiny",
+     "content": "Answers from memory: Fan et al. (2026), preprint. Shortcuts: METR (2025).",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "normal",
+     "content": "**The run can finish without an error and still have any of these problems.**",
+     "align": "center",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "ra-framework",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 1,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "A simple framework: research assistants and agents",
+     "step": 0
+    },
+    {
+     "type": "table",
+     "widths": [
+      1.2,
+      3,
+      3.4
+     ],
+     "headerRows": 1,
+     "headerCols": 0,
+     "columnAlign": [],
+     "rows": [
+      [
+       "",
+       "With a research assistant",
+       "With an agent"
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**1. Define**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Write the codebook and fix the sources",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Choose a fixed list or an open search, and say what a wrong answer looks like",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**2. Protect**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Give rules and tell them to ask. They do not always ask",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Build in rules that stop it, because it may not ask either",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**3. Pilot**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Train them on a few cases, and they remember",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Run a few cases more than once, read the log and rewrite the instructions",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**4. Evaluate**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Have two people code the same sample (intercoder reliability)",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Also \"read\" the log (LLM as judge), and compare with an outside list",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**5. Repeat**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Send the work back, which is slow and costly",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Repair the problem, run it again and evaluate again",
+          "step": 0
+         }
+        ]
+       }
+      ]
+     ],
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "tiny",
+     "content": "This does not cover harder pipelines.",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "normal",
+     "content": "**With an open search, I have to evaluate the search as well as the coding.**",
+     "align": "center",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "checkers",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 1,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "Who evaluates the agent's work?",
+     "step": 0
+    },
+    {
+     "type": "table",
+     "widths": [
+      1.2,
+      4,
+      2.6
+     ],
+     "headerRows": 1,
+     "headerCols": 0,
+     "columnAlign": [],
+     "rows": [
+      [
+       "",
+       "Examples",
+       "Weak spots"
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**Code**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Is there a final code for every case?",
+          "step": 0
+         },
+         {
+          "type": "text",
+          "size": "small",
+          "content": "How long did it take, and how many searches did it run?",
+          "step": 0
+         },
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Is the quote on the page?",
+          "step": 0
+         },
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Which pages did it find but never open?",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "It only checks what I told it to check. It can flag a strange case, but not explain it",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**LLM as judge**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "We asked it to read the whole report. Did it, or did it take a shortcut?",
+          "step": 0
+         },
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Did this person say the quote, or did someone else?",
+          "step": 0
+         },
+         {
+          "type": "text",
+          "size": "small",
+          "content": "The agent found nothing. Is there a statement on the pages it saved?",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "It may prefer longer answers",
+          "step": 0
+         },
+         {
+          "type": "text",
+          "size": "small",
+          "content": "It can give the same wrong answer every time",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**Human**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Replace the LLM judge: read the cases and decide",
+          "step": 0
+         },
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Validate the LLM judge: code a random sample, then report agreement, precision and recall",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Slow and costly, and people disagree",
+          "step": 0
+         }
+        ]
+       }
+      ]
+     ],
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "tiny",
+     "content": "LLM judges: Zheng et al. (2023); Im (2026), preprint.",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "small",
+     "content": "None of them can see a page the agent never found.",
+     "align": "center",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "normal",
+     "content": "**Validate LLM judges with human coding where possible, if the humans are qualified.**",
+     "align": "center",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "two-designs",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 0,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "We will walk through two projects",
+     "step": 0
+    },
+    {
+     "type": "table",
+     "widths": [
+      1.2,
+      3,
+      3.6
+     ],
+     "headerRows": 1,
+     "headerCols": 0,
+     "columnAlign": [],
+     "rows": [
+      [
+       "",
+       "Study 1: the Iran war",
+       "Study 2: fiscal laws"
+      ],
+      [
+       "**The corpus**",
+       "An open search of the web",
+       "A fixed list: every law in the official databases"
+      ],
+      [
+       "**API bill**",
+       "$58",
+       "About $1,000 so far"
+      ]
+     ],
+     "step": 0
+    }
+   ]
+  },
+  {
+   "id": "hormuz-question",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 2,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "Study 1: does economic exposure shape opposition to a war?",
+     "step": 0
+    },
+    {
+     "type": "columns",
+     "widths": [
+      1,
+      1
+     ],
+     "valign": "top",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "text",
+         "size": "small",
+         "content": "**The event.** On 28 February 2026 the US launched military operations against Iran. The Strait of Hormuz effectively closed shortly after.",
+         "step": 0
+        },
+        {
+         "type": "text",
+         "size": "small",
+         "content": "**The puzzle.** The economic costs were not spread evenly across congressional districts. Petrochemicals and freight were hit hard. Finance, education and legal services were insulated.",
+         "step": 0
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "text",
+         "size": "small",
+         "content": "**The hypothesis.** Legislators from more exposed districts express greater opposition to the conflict, so more exposure should mean less support for the war.",
+         "step": 1
+        },
+        {
+         "type": "text",
+         "size": "small",
+         "content": "**The data I needed.** What every member of the House and Senate said about the war, collected and coded quickly by one researcher.",
+         "step": 2
+        }
+       ]
+      }
+     ],
+     "step": 0
+    }
+   ]
+  },
+  {
+   "id": "hormuz-workflow",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 1,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "Study 1: the workflow",
+     "step": 0
+    },
+    {
+     "type": "table",
+     "widths": [
+      3.4,
+      2.6
+     ],
+     "headerRows": 1,
+     "headerCols": 0,
+     "columnAlign": [],
+     "rows": [
+      [
+       "Stage",
+       "Who does it"
+      ],
+      [
+       "**1. Rank industries** by who is hurt most if the Strait closes",
+       "**A language model**"
+      ],
+      [
+       "**2. Measure each district's exposure** from its jobs",
+       "**An agent** that writes and runs code"
+      ],
+      [
+       "**3. Collect statements** by each member of Congress",
+       "**An agent** with web search, then a script"
+      ],
+      [
+       "**4. Code the statements** and estimate the effect",
+       "**A language model**, then a script"
+      ]
+     ],
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "small",
+     "content": "Most of this talk is about stage 3, because that is the open search.",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "size": "tiny",
+     "content": "Model: GPT-5.4 mini (OpenAI, version of 17 March 2026) at every step that uses a model. Industries ranked in April 2026. Statements collected and coded on 9 May 2026, in 83 minutes.",
+     "step": 0
+    }
+   ]
+  },
+  {
+   "id": "hormuz-design",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 0,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "Stage 3: the agent collects the statements",
+     "step": 0
+    },
+    {
+     "type": "table",
+     "widths": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "headerRows": 1,
+     "headerCols": 0,
+     "columnAlign": [],
+     "rows": [
+      [
+       "Retrieve",
+       "Archive",
+       "Extract",
+       "Verify"
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "A model searches the web and returns links only",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "We save every page that opens",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "A model without internet access pulls out word-for-word quotes",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "A script checks each quote against the saved page (95% match)",
+          "step": 0
+         }
+        ]
+       }
+      ]
+     ],
+     "step": 0
+    },
+    {
+     "type": "break",
+     "lines": 0.4,
+     "step": 0
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "size": "small",
+     "start": 1,
+     "progressive": false,
+     "items": [
+      {
+       "content": "Searching and reading are separate steps, so the model can only quote pages we saved."
+      },
+      {
+       "content": "If no quote is verified, the agent searches again in a new way, up to five times. After that, the member is coded **silent**."
+      }
+     ],
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "normal",
+     "content": "**The LLM is allowed to search, but not to pretend it has read what it searched.**",
+     "align": "center",
+     "step": 0
+    }
+   ]
+  },
+  {
+   "id": "hormuz-rounds",
+   "hidden": false,
+   "layout": "data",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 1,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "The agent searches until it finds a quote",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "src": "hormuz_loop_v3.svg?v=1",
+     "caption": "",
+     "width": "100%",
+     "fit": "contain",
+     "focus": "center",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "small",
+     "content": "It stops after five tries. A script makes that decision, not the model.",
+     "align": "center",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "failure-log",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 3,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "Study 1: the failure log",
+     "step": 0
+    },
+    {
+     "type": "columns",
+     "widths": [
+      2,
+      3
+     ],
+     "valign": "top",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "text",
+         "size": "normal",
+         "content": "The write-up called the 2,198 failed page downloads *\"normal web noise\"*.",
+         "step": 0
+        },
+        {
+         "type": "text",
+         "size": "normal",
+         "content": "I explored the log with an agent. It wrote code to count the errors.",
+         "step": 1
+        },
+        {
+         "type": "text",
+         "size": "normal",
+         "content": "In **1,813** cases the site had refused us (error 403).",
+         "step": 1
+        },
+        {
+         "type": "text",
+         "size": "normal",
+         "content": "Only 152 were dead links.",
+         "step": 1
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "table",
+         "widths": [
+          2,
+          2
+         ],
+         "headerRows": 1,
+         "headerCols": 0,
+         "columnAlign": [],
+         "rows": [
+          [
+           "Share of search results the model could read",
+           ""
+          ],
+          [
+           {
+            "blocks": [
+             {
+              "type": "text",
+              "size": "small",
+              "content": "house.gov",
+              "step": 0
+             }
+            ]
+           },
+           {
+            "blocks": [
+             {
+              "type": "text",
+              "size": "small",
+              "content": "**73%** (847 of 1,164)",
+              "step": 0
+             }
+            ]
+           }
+          ],
+          [
+           {
+            "blocks": [
+             {
+              "type": "text",
+              "size": "small",
+              "content": "news and other",
+              "step": 0
+             }
+            ]
+           },
+           {
+            "blocks": [
+             {
+              "type": "text",
+              "size": "small",
+              "content": "**58%** (1,657 of 2,881)",
+              "step": 0
+             }
+            ]
+           }
+          ],
+          [
+           {
+            "blocks": [
+             {
+              "type": "text",
+              "size": "small",
+              "content": "congress.gov",
+              "step": 0
+             }
+            ]
+           },
+           {
+            "blocks": [
+             {
+              "type": "text",
+              "size": "small",
+              "content": "**0.2%** (2 of 848)",
+              "step": 0
+             }
+            ]
+           }
+          ],
+          [
+           {
+            "blocks": [
+             {
+              "type": "text",
+              "size": "small",
+              "content": "senate.gov",
+              "step": 0
+             }
+            ]
+           },
+           {
+            "blocks": [
+             {
+              "type": "text",
+              "size": "small",
+              "content": "**0%** (0 of 654)",
+              "step": 0
+             }
+            ]
+           }
+          ],
+          [
+           {
+            "blocks": [
+             {
+              "type": "text",
+              "size": "small",
+              "content": "social media",
+              "step": 0
+             }
+            ]
+           },
+           {
+            "blocks": [
+             {
+              "type": "text",
+              "size": "small",
+              "content": "**0%** (0 of 158)",
+              "step": 0
+             }
+            ]
+           }
+          ]
+         ],
+         "step": 2
+        }
+       ]
+      }
+     ],
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "small",
+     "content": "The table also counts pages that loaded but that my own filter threw out.",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "size": "normal",
+     "content": "**The search found Senate pages, but we could not open any of them.**",
+     "align": "center",
+     "step": 3
+    }
+   ]
+  },
+  {
+   "id": "stopping-rule",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 1,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "The estimate depends on when the search stops",
+     "step": 0
+    },
+    {
+     "type": "table",
+     "widths": [
+      2,
+      1,
+      1.5,
+      2.2
+     ],
+     "headerRows": 1,
+     "headerCols": 0,
+     "columnAlign": [],
+     "rows": [
+      [
+       "Search stops after",
+       "N",
+       "Exposure β",
+       "95% CI"
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Try 1: name",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "134",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "−0.037",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "−0.115 to 0.042",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Try 2: name variants",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "219",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "−0.013",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "−0.078 to 0.051",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Try 3: own channels",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "235",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "+0.010",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "−0.052 to 0.072",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Try 4: indirect signs",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "272",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "+0.025",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "−0.035 to 0.086",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Try 5: local press (the full run)",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "302",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**+0.035**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "−0.026 to 0.096",
+          "step": 0
+         }
+        ]
+       }
+      ]
+     ],
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "small",
+     "content": "N is the members with at least 3 verified quotes. Stopping early gives the negative effect I predicted. None of these estimates is significant, and all of them leave out the 89 silent members.",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "iran-code",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 1,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "Study 1: code-based evaluation",
+     "step": 0
+    },
+    {
+     "type": "columns",
+     "widths": [
+      1.45,
+      1
+     ],
+     "valign": "top",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "table",
+         "widths": [
+          1.25,
+          1
+         ],
+         "headerRows": 1,
+         "headerCols": 0,
+         "columnAlign": [],
+         "rows": [
+          [
+           "Question",
+           "What the code found"
+          ],
+          [
+           {
+            "blocks": [
+             {
+              "type": "text",
+              "size": "small",
+              "content": "Does every member have a final code?",
+              "step": 0
+             }
+            ]
+           },
+           {
+            "blocks": [
+             {
+              "type": "text",
+              "size": "small",
+              "content": "**538 of 538**",
+              "step": 0
+             }
+            ]
+           }
+          ],
+          [
+           {
+            "blocks": [
+             {
+              "type": "text",
+              "size": "small",
+              "content": "Is the quote on the saved page?",
+              "step": 0
+             }
+            ]
+           },
+           {
+            "blocks": [
+             {
+              "type": "text",
+              "size": "small",
+              "content": "**2,852 of 2,914** (98%)",
+              "step": 0
+             }
+            ]
+           }
+          ],
+          [
+           {
+            "blocks": [
+             {
+              "type": "text",
+              "size": "small",
+              "content": "How many pages could the model read?",
+              "step": 0
+             }
+            ]
+           },
+           {
+            "blocks": [
+             {
+              "type": "text",
+              "size": "small",
+              "content": "**2,522 of 5,788** (44%)",
+              "step": 0
+             }
+            ]
+           }
+          ],
+          [
+           {
+            "blocks": [
+             {
+              "type": "text",
+              "size": "small",
+              "content": "Is the same quote credited to two members?",
+              "step": 0
+             }
+            ]
+           },
+           {
+            "blocks": [
+             {
+              "type": "text",
+              "size": "small",
+              "content": "**24** quotes",
+              "step": 0
+             }
+            ]
+           }
+          ],
+          [
+           {
+            "blocks": [
+             {
+              "type": "text",
+              "size": "small",
+              "content": "Is the date inside the study period?",
+              "step": 0
+             }
+            ]
+           },
+           {
+            "blocks": [
+             {
+              "type": "text",
+              "size": "small",
+              "content": "**113** too early, 53% undated",
+              "step": 0
+             }
+            ]
+           }
+          ],
+          [
+           {
+            "blocks": [
+             {
+              "type": "text",
+              "size": "small",
+              "content": "Is any member an outlier?",
+              "step": 0
+             }
+            ]
+           },
+           {
+            "blocks": [
+             {
+              "type": "text",
+              "size": "small",
+              "content": "One has **41** quotes. The median is 4",
+              "step": 0
+             }
+            ]
+           }
+          ]
+         ],
+         "step": 0
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "image",
+         "src": "check_iran_code.svg?v=3",
+         "caption": "",
+         "width": "100%",
+         "fit": "contain",
+         "focus": "center",
+         "step": 0
+        }
+       ]
+      }
+     ],
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "normal",
+     "content": "**Code found a warning sign for 54 of the 89 silent members.**",
+     "align": "center",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "iran-llm",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 2,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "Study 1: LLM-based evaluation",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "small",
+     "content": "Claude Sonnet read the agent's log for **all 538 members**, twice.",
+     "step": 0
+    },
+    {
+     "type": "table",
+     "widths": [
+      1.5,
+      1.1
+     ],
+     "headerRows": 1,
+     "headerCols": 0,
+     "columnAlign": [],
+     "rows": [
+      [
+       "We asked the judge",
+       "What it said"
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Did the agent run the searches we asked for, or take a shortcut?",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**No shortcuts** for any member",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Did this member say the quote, or did someone else?",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**75 of 2,679** quotes belong to someone else",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "The agent found nothing. Does the log point to a statement it missed?",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**Yes for 33 of the 89** silent members",
+          "step": 0
+         }
+        ]
+       }
+      ]
+     ],
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "small",
+     "content": "It flagged all 22 silent members we already knew were wrong.",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "size": "tiny",
+     "content": "We count an answer only if the judge gave it both times. No human has evaluated the judge yet.",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "normal",
+     "content": "**The agent followed our instructions and still missed statements.**",
+     "align": "center",
+     "step": 2
+    }
+   ]
+  },
+  {
+   "id": "source-quality",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 0,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "Study 1: quality of the sources",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "small",
+     "content": "Where did the 2,679 quotes come from?",
+     "step": 0
+    },
+    {
+     "type": "table",
+     "widths": [
+      4,
+      1.2,
+      1.2
+     ],
+     "headerRows": 1,
+     "headerCols": 0,
+     "columnAlign": [
+      "l",
+      "l",
+      "l"
+     ],
+     "rows": [
+      [
+       "Source",
+       "House",
+       "Senate"
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**Government page, mostly the member's own**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**46%**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**1%**",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Full transcript",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "7%",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "0%",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "News outlet",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "34%",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "81%",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Copy of someone else's text",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "4%",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "7%",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Site that Wikipedia rates unreliable",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "7%",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "9%",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Advocacy group, blog or other",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "1%",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "2%",
+          "step": 0
+         }
+        ]
+       }
+      ]
+     ],
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "tiny",
+     "content": "2,100 House quotes and 579 Senate quotes. Ratings: Wikipedia, Reliable sources/Perennial sources. An LLM graded the sites, and no human has evaluated it yet.",
+     "step": 0
+    }
+   ]
+  },
+  {
+   "id": "fiscal-question",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 3,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "Study 2: who bears the cost of austerity?",
+     "step": 0
+    },
+    {
+     "type": "columns",
+     "widths": [
+      1,
+      1
+     ],
+     "valign": "top",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "text",
+         "size": "small",
+         "content": "**The question.** When governments cut the deficit, who bears the cost: ordinary voters, specific groups such as pensioners and public-sector workers, or the rich and firms?",
+         "step": 0
+        },
+        {
+         "type": "text",
+         "size": "small",
+         "content": "**The gap.** The standard datasets (Devries et al. 2011; Alesina, Favero & Giavazzi 2019) record how large each consolidation was, split into taxes and spending. That split does not show who pays. Alesina et al. cover 16 countries, to 2014.",
+         "step": 1
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "text",
+         "size": "small",
+         "content": "**The data I need.** Every fiscal measure by national governments in 38 OECD countries, 2000–2025, with one row per measure and the law that enacts it.",
+         "step": 2
+        },
+        {
+         "type": "text",
+         "size": "small",
+         "content": "**Why agents.** This means reading every law these parliaments passed, in their own languages.",
+         "step": 3
+        }
+       ]
+      }
+     ],
+     "step": 0
+    }
+   ]
+  },
+  {
+   "id": "fiscal-task",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 1,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "Study 2: the workflow, from laws to dataset",
+     "step": 0
+    },
+    {
+     "type": "table",
+     "widths": [
+      1.7,
+      4
+     ],
+     "headerRows": 1,
+     "headerCols": 0,
+     "columnAlign": [],
+     "rows": [
+      [
+       "Step",
+       "What happens"
+      ],
+      [
+       "**1. Gather the documents**",
+       "Download every law from each country's official database, with budgets and reports"
+      ],
+      [
+       "**2. Get the text ready**",
+       "Clean the text of each law"
+      ],
+      [
+       "**3. Sort the money laws**",
+       "A model decides if each law is fiscal"
+      ],
+      [
+       "**4. Read each law**",
+       "A model lists every provision, with a quote that we check"
+      ],
+      [
+       "**5. Group into measures**",
+       "Turn the provisions into policy changes"
+      ],
+      [
+       "**6. Find the reason**",
+       "Search official documents for the stated motive: deficit reduction or not"
+      ],
+      [
+       "**7. Second opinion**",
+       "A second model evaluates the austerity codes"
+      ],
+      [
+       "**8. Build the final table**",
+       "Join everything into one dataset"
+      ]
+     ],
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "small",
+     "content": "Agents wrote the code for every step.",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "fiscal-line-1",
+   "hidden": false,
+   "layout": "full",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 0,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "fiscal_line_1_v3.svg?e=1&v=2",
+     "caption": "",
+     "width": "100%",
+     "fit": "contain",
+     "focus": "center",
+     "step": 0
+    }
+   ]
+  },
+  {
+   "id": "fiscal-line-2",
+   "hidden": false,
+   "layout": "full",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 0,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "fiscal_line_2_v3.svg?e=1&v=2",
+     "caption": "",
+     "width": "100%",
+     "fit": "contain",
+     "focus": "center",
+     "step": 0
+    }
+   ]
+  },
+  {
+   "id": "fiscal-code",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 0,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "Study 2: code-based evaluation",
+     "step": 0
+    },
+    {
+     "type": "table",
+     "widths": [
+      1,
+      1.25
+     ],
+     "headerRows": 1,
+     "headerCols": 0,
+     "columnAlign": [],
+     "rows": [
+      [
+       "Question",
+       "What the code found"
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**Are there gaps in the law numbers?**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Turkey had 82. We followed up: **79 were laws the president sent back**, so they were never published",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**Is any country-year empty or odd?**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "None of 988 is empty, 13 look odd",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**Do outside lists have laws we missed?**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Yes, for example decrees in Portugal and Colombia",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**Is the quote in the law?**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "97.5% of 828,545 provisions",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**Did any model answer come back blank or cut off?**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "99.97% of 455,744 answers are clean",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**Does it find a fake tax or benefit change we planted?**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "27 of 32. The 5 misses were a flaw in the test",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**Did every law reach the final dataset?**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**No. 1,084 laws had stopped halfway**",
+          "step": 0
+         }
+        ]
+       }
+      ]
+     ],
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "tiny",
+     "content": "Quote check: laws with up to 150 provisions. We have since re-run the 1,084 laws for $1.95.",
+     "step": 0
+    }
+   ]
+  },
+  {
+   "id": "outside-lists",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 0,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "Study 2: evaluation against outside lists",
+     "step": 0
+    },
+    {
+     "type": "table",
+     "widths": [
+      3,
+      2.6,
+      2.6
+     ],
+     "headerRows": 1,
+     "headerCols": 0,
+     "columnAlign": [],
+     "rows": [
+      [
+       "Outside list",
+       "How much of it we have",
+       "What we were missing"
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Germany's gazette index, 2000–2022",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "2,555 of 2,555 laws",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Nothing",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Laws cited in other laws",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "97.5% of 44,191",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Portuguese and Colombian decrees",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Alesina et al., hand-coded",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "67% of measures ≥ 0.1% GDP (79% without the vague ones)",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "22% of provisions had been lost",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "IMF Global Fiscal Actions, key austerity",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "73% (95% of acts of parliament)",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Tax-rate tables in big laws",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "OECD Tax Policy Reforms",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "86% (102 of 118)",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "939 laws with no usable text",
+          "step": 0
+         }
+        ]
+       }
+      ]
+     ],
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "small",
+     "content": "A model judged some of these matches, and I still have to read the misses myself.",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "normal",
+     "content": "**Four of the five lists found a different gap. The quote check had found none of them.**",
+     "align": "center",
+     "step": 0
+    }
+   ]
+  },
+  {
+   "id": "coverage-laws",
+   "hidden": false,
+   "layout": "full",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 0,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "coverage_laws.svg?v=1",
+     "caption": "",
+     "width": "100%",
+     "fit": "contain",
+     "focus": "center",
+     "step": 0
+    }
+   ]
+  },
+  {
+   "id": "fiscal-llm",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 1,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "Study 2: LLM-based evaluation",
+     "step": 0
+    },
+    {
+     "type": "columns",
+     "widths": [
+      1,
+      1.1
+     ],
+     "valign": "top",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "text",
+         "size": "small",
+         "content": "**The question:** why did the government raise this tax or cut this spending?",
+         "step": 0
+        },
+        {
+         "type": "text",
+         "size": "small",
+         "content": "**The first model:** it read only 10 short passages, picked by our search.",
+         "step": 0
+        },
+        {
+         "type": "text",
+         "size": "small",
+         "content": "**Its answer:** for 106,771 measures, \"no reason found\".",
+         "step": 0
+        },
+        {
+         "type": "text",
+         "size": "small",
+         "content": "**Our doubt:** is there really no reason, or did it not see the right page?",
+         "step": 0
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "text",
+         "size": "small",
+         "content": "**The evaluation:** we took 150 of these, and Claude Sonnet read up to 100 passages for each.",
+         "step": 0
+        },
+        {
+         "type": "image",
+         "src": "check_fiscal_llm_v7.svg?v=3",
+         "caption": "",
+         "width": "100%",
+         "fit": "contain",
+         "focus": "center",
+         "step": 0
+        }
+       ]
+      }
+     ],
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "tiny",
+     "content": "150 drawn at random, from 35 countries. Sonnet read each one twice. It can miss some too: it found 29 of 40 measures that had a reason. No human has evaluated it yet.",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "normal",
+     "content": "**In 28 of those 30, our search never showed the model the right page.**",
+     "align": "center",
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "framework",
+   "hidden": false,
+   "layout": "full",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 0,
+   "blocks": [
+    {
+     "type": "image",
+     "src": "framework_v3_short.svg?v=2",
+     "caption": "",
+     "width": "100%",
+     "fit": "contain",
+     "focus": "center",
+     "step": 0
+    }
+   ]
+  },
+  {
+   "id": "risk-injection",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 2,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "Risk: prompt injection",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "small",
+     "content": "A web page can hide orders for your agent, and the agent may follow them.",
+     "step": 0
+    },
+    {
+     "type": "table",
+     "widths": [
+      3,
+      1
+     ],
+     "headerRows": 1,
+     "headerCols": 0,
+     "columnAlign": [],
+     "rows": [
+      [
+       "US government test: the agent tried to steal passwords",
+       "How often"
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Claude Opus 4 and GPT-5 (average)",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "4%",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "gpt-oss (open weights, US)",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "27%",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "DeepSeek R1-0528 (open weights, China)",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "37%",
+          "step": 0
+         }
+        ]
+       }
+      ]
+     ],
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "small",
+     "content": "With open weights, you have to add the safety filters yourself. But no model is safe: with enough tries, Claude was tricked in **41%** of tasks.",
+     "step": 1
+    },
+    {
+     "type": "text",
+     "size": "normal",
+     "content": "**Run agents in a sandbox if you can.**",
+     "align": "center",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "size": "small",
+     "content": "A sandbox is a closed space on the computer. The agent sees only the files it needs, has no passwords, and can reach only the websites you allow.",
+     "step": 2
+    },
+    {
+     "type": "text",
+     "size": "tiny",
+     "content": "NIST/CAISI (2025); General Analysis (2026).",
+     "step": 0
+    }
+   ]
+  },
+  {
+   "id": "risks",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 3,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "Risks",
+     "step": 0
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "size": "normal",
+     "start": 1,
+     "progressive": true,
+     "items": [
+      {
+       "content": "**Silent errors.** A step can say \"done\" while data are missing."
+      },
+      {
+       "content": "**Unequal access.** Some websites refuse agents, so some countries get less data.",
+       "step": 1
+      },
+      {
+       "content": "**Agents do things you did not ask for.** A safety check stopped mine 7 times.",
+       "step": 2
+      },
+      {
+       "content": "**Costs can grow fast.** My first full plan for Study 2 would have cost about $15,000. Websearch has separate costs from tokens.",
+       "step": 3
+      }
+     ],
+     "step": 0
+    }
+   ]
+  },
+  {
+   "id": "lessons",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 7,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "Lessons learned",
+     "step": 0
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "size": "normal",
+     "start": 1,
+     "progressive": true,
+     "items": [
+      {
+       "content": "There will be errors you did not expect."
+      },
+      {
+       "content": "Evaluate after every step. Count what goes in and what comes out.",
+       "step": 1
+      },
+      {
+       "content": "Split tasks up to increase monitoring at separate stages.",
+       "step": 2
+      },
+      {
+       "content": "Do not rely on the agent to find its own errors. Claude's own evaluation caught 2 of the 14 biggest.",
+       "step": 3
+      },
+      {
+       "content": "Decide how you will test it before you start.",
+       "step": 4
+      },
+      {
+       "content": "Fixing and re-running is cheap. We re-ran 1,084 lost laws for $1.95.",
+       "step": 5
+      },
+      {
+       "content": "Learning to manage agents is like learning to manage research assistants.",
+       "step": 6
+      }
+     ],
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "normal",
+     "content": "**Evaluation is important, with LLMs it is cheap to iterate.**",
+     "align": "center",
+     "step": 7
+    }
+   ]
+  },
+  {
+   "id": "other-uses",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 0,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "What else have I used agents to collect?",
+     "step": 0
+    },
+    {
+     "type": "columns",
+     "widths": [
+      1,
+      1
+     ],
+     "valign": "top",
+     "columns": [
+      {
+       "blocks": [
+        {
+         "type": "text",
+         "size": "normal",
+         "content": "**The agent searched the web**",
+         "step": 0
+        },
+        {
+         "type": "list",
+         "ordered": false,
+         "size": "small",
+         "start": 1,
+         "progressive": false,
+         "items": [
+          {
+           "content": "Rules on government use of AI in 45 countries"
+          },
+          {
+           "content": "AI systems used by the 100 largest US cities"
+          },
+          {
+           "content": "AI laws and governors' orders in 50 US states"
+          },
+          {
+           "content": "Fiscal consolidations in 31 countries"
+          },
+          {
+           "content": "Press coverage of a debt cancellation in 5 countries"
+          },
+          {
+           "content": "What happened to 152 public algorithms in Europe"
+          },
+          {
+           "content": "What 4 MEPs say about digital sovereignty"
+          }
+         ],
+         "step": 0
+        }
+       ]
+      },
+      {
+       "blocks": [
+        {
+         "type": "text",
+         "size": "normal",
+         "content": "**The agent wrote code to download it**",
+         "step": 0
+        },
+        {
+         "type": "list",
+         "ordered": false,
+         "size": "small",
+         "start": 1,
+         "progressive": false,
+         "items": [
+          {
+           "content": "Heads of debt offices in 15 countries"
+          },
+          {
+           "content": "1.4 million public purchasing records in Brazil"
+          },
+          {
+           "content": "406,000 World Bank project documents"
+          },
+          {
+           "content": "303,000 comments on EU proposals"
+          },
+          {
+           "content": "47,000 written questions by Dutch MPs"
+          },
+          {
+           "content": "27,000 reports by US investment funds"
+          },
+          {
+           "content": "IMF country reports behind 123 loans"
+          },
+          {
+           "content": "306 votes in the UN General Assembly"
+          },
+          {
+           "content": "736,000 Bluesky posts about AI"
+          },
+          {
+           "content": "742 new datasets described in journal articles"
+          },
+          {
+           "content": "Prediction markets on 183 events"
+          }
+         ],
+         "step": 0
+        }
+       ]
+      }
+     ],
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "normal",
+     "content": "**Most of these are pilots or first passes, and they still need human evaluation.**",
+     "align": "center",
+     "step": 0
+    }
+   ]
+  },
+  {
+   "id": "unresolved",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 4,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "Unresolved problems",
+     "step": 0
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "size": "normal",
+     "start": 1,
+     "progressive": true,
+     "items": [
+      {
+       "content": "**What did the agent miss?** Code and judges only see what it found, and often there is no outside list."
+      },
+      {
+       "content": "**When should the search stop?** In Study 1, the estimate changed sign between the first and the last try.",
+       "step": 1
+      },
+      {
+       "content": "**Can someone repeat the study?** The agent may search differently, web pages change, and models are retired.",
+       "step": 2
+      },
+      {
+       "content": "**What is missing is not random.** But the log shows where the agent hit a wall, such as Senate.gov.",
+       "step": 3
+      }
+     ],
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "normal",
+     "content": "**If we know where the agent hit a wall, we can adjust our estimates or how we read the evidence.**",
+     "align": "center",
+     "step": 4
+    }
+   ]
+  },
+  {
+   "id": "improve",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 0,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "Opportunities to improve agents",
+     "step": 0
+    },
+    {
+     "type": "table",
+     "widths": [
+      1.5,
+      4
+     ],
+     "headerRows": 1,
+     "headerCols": 0,
+     "columnAlign": [],
+     "rows": [
+      [
+       "What we can change",
+       "What we could test"
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**A shared notebook**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Do agents find more if they can read each other's notes?",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**The harness**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "With the same model, do other tools or rules change the results?",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**Model and thinking time**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Which steps need a large model or more thinking?",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**Order of the agents**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Should one agent list the sources before the others search?",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**A grader in the loop**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Does the work improve if a judge evaluates it and sends the agent back?",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**Search language**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Do we miss less if we search in the language of the source?",
+          "step": 0
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "**When to stop**",
+          "step": 0
+         }
+        ]
+       },
+       {
+        "blocks": [
+         {
+          "type": "text",
+          "size": "small",
+          "content": "Does one more round of searching still find something new?",
+          "step": 0
+         }
+        ]
+       }
+      ]
+     ],
+     "step": 0
+    }
+   ]
+  },
+  {
+   "id": "close",
+   "hidden": false,
+   "layout": "auto",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 0,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "Conclusions",
+     "step": 0
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "size": "normal",
+     "start": 1,
+     "progressive": false,
+     "items": [
+      {
+       "content": "**How the agent finds documents is part of your measurement.** Write it down, and report how much it could open for each group.",
+       "number": 1
+      },
+      {
+       "content": "**A quote check catches made-up text.** It does not show what was missed, so evaluate that too.",
+       "number": 2
+      },
+      {
+       "content": "**Design the test with the study.** Decide what a wrong answer looks like in your task, and what would show it.",
+       "number": 3
+      },
+      {
+       "content": "**AI agent evaluation is a growing field.** Everyone needs to be an expert to evaluate their own use cases.",
+       "number": 4
+      }
+     ],
+     "step": 0
+    },
+    {
+     "type": "break",
+     "lines": 0.4,
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "small",
+     "content": "This is work in progress. The fiscal data are not finished, and have not been evaluated against a human-coded sample.",
+     "step": 0
+    },
+    {
+     "type": "text",
+     "size": "tiny",
+     "content": "Thank you. m.r.di.giuseppe@fsw.leidenuniv.nl · github.com/matthewdigiuseppe/MStack",
+     "step": 0
+    }
+   ]
+  },
+  {
+   "id": "judge-prompt-1",
+   "hidden": false,
+   "layout": "data",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 0,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "Backup: the exact prompt for the LLM judge (1 of 2)",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "src": "judge_prompt_1.svg?v=1",
+     "caption": "",
+     "width": "100%",
+     "fit": "contain",
+     "focus": "center",
+     "step": 0
+    }
+   ]
+  },
+  {
+   "id": "judge-prompt-2",
+   "hidden": false,
+   "layout": "data",
+   "background": null,
+   "header": "",
+   "aside": "",
+   "speaker": "",
+   "print": "",
+   "steps": 0,
+   "blocks": [
+    {
+     "type": "title",
+     "content": "Backup: the exact prompt for the LLM judge (2 of 2)",
+     "step": 0
+    },
+    {
+     "type": "image",
+     "src": "judge_prompt_2.svg?v=1",
+     "caption": "",
+     "width": "100%",
+     "fit": "contain",
+     "focus": "center",
+     "step": 0
+    }
+   ]
+  }
+ ]
+}

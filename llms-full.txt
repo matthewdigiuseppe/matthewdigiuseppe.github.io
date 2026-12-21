@@ -520,7 +520,7 @@ An introductory lecture on the capabilities and limitations of large language mo
 - 2018 — [How Debt Finance Leads to War and Defense Spending](https://www.niskanencenter.org/episode-15-how-debt-finance-leads-to-war-and-defense-spending/) — Guest, Niskanen Center’s Science of Politics podcast, Episode 15
 
 ### Invited Talks
-- December 2026 — TaDa Speaker Series — University of Salzburg
+- December 2026 — [TaDa Speaker Series](https://www.matthewdigiuseppe.com/slides/tada-agents/) — University of Salzburg
 - December 2026 — ISGA Series: Agentic AI — Institute of Security and Global Affairs, Leiden University
 - November 2026 · Keynote — [Politics in the Age of GenAI: Opportunities and Threats of Agentic AI for Political Science Graduates](https://www.matthewdigiuseppe.com/slides/leuven-keynote/) — KU Leuven
 - September 2026 — [Agentic AI in Social Science Research: From Annotators to Autonomous Pipelines](https://www.matthewdigiuseppe.com/Agentic_AI_SS_Research_May2026.pdf) — School of Social Sciences, University of Manchester
