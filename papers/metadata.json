@@ -46,7 +46,7 @@
       "Paula, Katrin",
       "Rommel, Tobias"
     ],
-    "year": 2025
+    "year": 2026
   },
   "jev-versus-llms-accuracy-cost": {
     "authors": [
@@ -70,6 +70,15 @@
       "Jee, Haemin",
       "Kim, Tongfi"
     ]
+  },
+  "mass-attitudes-efficiency-sovereignty-trade": {
+    "authors": [
+      "Collewet, Marion",
+      "DiGiuseppe, Matthew",
+      "Kantorowicz, Jaroslaw",
+      "Vrijburg, Hendrik"
+    ],
+    "year": 2026
   },
   "llm-based-measurement-latent-attributes": {
     "authors": [

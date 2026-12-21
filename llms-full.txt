@@ -91,16 +91,16 @@ DiGiuseppe, M., & Del Ponte, A. (2023). Bottom-Up Preferences for Public Debt Re
 
 The public places an important constraint on a government’s ability to maintain stable debt burdens and repay sovereign debt in times of crisis. Yet, scholars have only begun to examine how the public reasons about government debt. The nascent literature finds that a mix of ego-tropic reasoning and top-down elite cues inform public attitudes on sovereign debt policy. In this paper, we propose a bottom-up explanation to complement existing theories. We argue that citizens’ preferences over sovereign debt are also driven by their attitudes toward private debt. Drawing from theories and methods from moral psychology, we propose that the link between private and public debt is similar to other folk economic beliefs that conflate how household and government budgets work. To test our argument, we conducted several preregistered studies. In Brazil and Italy, we find observational evidence that private debt attitudes are significantly correlated with citizens’ positions on public debt, and this is in part driven by their self-reported moral convictions. A survey experiment fielded in Italy finds that manipulating attitudes toward private debt changes support for public debt repayment.
 
-### AI on the Battlefield? Revisiting Public Support for LAWs
+### AI on the Battlefield? Public Support for Lethal Autonomous Weapons
 
-DiGiuseppe, M., Paula, K., & Rommel, T. (2025). AI on the Battlefield? Revisiting Public Support for LAWs.
+DiGiuseppe, M., Paula, K., & Rommel, T. (2026). AI on the Battlefield? Public Support for Lethal Autonomous Weapons.
 
 - Status: Working paper (revise & resubmit)
 - Topics: AI & Politics
-- Preprint on OSF: https://osf.io/preprints/socarxiv/s8ab5_v1
+- Preprint on OSF: https://osf.io/preprints/socarxiv/s8ab5_v2
 - Text version (with full text): https://www.matthewdigiuseppe.com/papers/ai-battlefield-revisiting-public-support.md
 
-Why do citizens support the development of lethal autonomous weapons (LAWs)? In this paper, we revisit the claim that support for taboo weapons is driven by the logic of external threats, now that individuals are more familiar with artificial intelligence and the international environment has grown more uncertain. In our study, we probe public attitudes toward both the development of LAWs and international cooperation to address the risks. Based on original survey data from 2,500 respondents in the US, we provide an observational as well as an experimental analysis. Observationally, general support for AI and favorable views of militarism and US hegemony as well as perceived competition from other countries are highly correlated with support for the use of lethal AI-weapons. Experimentally, we show that information that rivals or allies are already developing such weapons increases support for LAWs. Additionally, we find that competition from other countries does not influence support for global cooperation to limit AI on the battlefield. Overall, our analysis supports the idea that concerns for security have the power to override opposition to these taboo weapons.
+Why do citizens support the development of lethal autonomous weapons (LAWs)? In this research note, we reexamine the claim that support for these weapons is driven by the logic of external threats, now that individuals are familiar with artificial intelligence and the international environment has grown more uncertain. In our study, we probe public attitudes toward both the development of LAWs and, in a departure from previous studies, international cooperation to address the risks. Based on original survey data from the US (N=2,522), we show that information that rivals or allies are already developing such weapons increases support for LAWs. We do not find that appeals to maintain global leadership absent development elsewhere increase support. Additionally, we find that competition from other countries does not significantly influence support for global cooperation to limit AI on the battlefield. Overall, our analysis supports the idea that concerns for security have the power to reduce opposition to these weapons.
 
 ### JEV versus LLMs: Accuracy, Cost and Calibration on Seven Political Science Replications
 
@@ -130,6 +130,16 @@ DiGiuseppe, M., Becker, J., Jee, H., & Kim, T. External Threats and Support for 
 
 - Status: Working paper (under review)
 - Text version: https://www.matthewdigiuseppe.com/papers/external-threats-support-international-cooperation.md
+
+### Mass Attitudes on the Efficiency-Sovereignty Trade-Off in Climate Policy
+
+Collewet, M., DiGiuseppe, M., Kantorowicz, J., & Vrijburg, H. (2026). Mass Attitudes on the Efficiency-Sovereignty Trade-Off in Climate Policy. Leiden University Department of Economics Research Memorandum 2026.05.
+
+- Status: Working paper (under review)
+- PDF on Leiden University: https://www.universiteitleiden.nl/binaries/content/assets/rechtsgeleerdheid/fiscaal-en-economische-vakken/economie/rm_2026_05.pdf
+- Text version (with full text): https://www.matthewdigiuseppe.com/papers/mass-attitudes-efficiency-sovereignty-trade.md
+
+Climate transfers to the Global South can be part of a policy package that meets climate targets in a relatively cost-efficient way, but they represent a loss of sovereignty over climate policy that may be perceived as undesirable by citizens. In a choice experiment, we present 2,500 French citizens with policy packages that vary in the size of transfers, the costs of mitigation in the home economy, and total costs (the sum of both). We show that citizens are cost-minimizers: given a climate target, they choose, on average, the amount of transfers to the Global South that minimizes total costs to the taxpayer. We also find suggestive evidence that citizens are willing to pay substantial amounts to limit global warming. Support for climate transfers to the Global South may thus be enhanced by emphasizing their cost-effectiveness at the macro-economic level.
 
 ### LLM-Based Measurement of Latent Attributes in Trade Data
 

@@ -21,10 +21,11 @@ This file lists everything on the site in plain text. Each paper has its own Mar
 - [Is the IMF a Scapegoat? A Survey Experiment in Kenya & Ghana](https://www.matthewdigiuseppe.com/papers/imf-scapegoat-survey-experiment-kenya.md): DiGiuseppe, M., Brown, K., Abouharb, R., & Reinsberg, B. (2024). Forthcoming at International Studies Quarterly. Full text.
 - [Prediction in Political Economy: Pre-Registered Forecasts of Sovereign Debt Crises](https://www.matthewdigiuseppe.com/papers/prediction-political-economy-pre-registered.md): Shea, P.E., & DiGiuseppe, M. (2026).
 - [Bottom-Up Preferences for Public Debt Reduction and Repayment](https://www.matthewdigiuseppe.com/papers/bottom-up-preferences-public-debt.md): DiGiuseppe, M., & Del Ponte, A. (2023). Full text.
-- [AI on the Battlefield? Revisiting Public Support for LAWs](https://www.matthewdigiuseppe.com/papers/ai-battlefield-revisiting-public-support.md): DiGiuseppe, M., Paula, K., & Rommel, T. (2025). Full text.
+- [AI on the Battlefield? Public Support for Lethal Autonomous Weapons](https://www.matthewdigiuseppe.com/papers/ai-battlefield-revisiting-public-support.md): DiGiuseppe, M., Paula, K., & Rommel, T. (2026). Full text.
 - [JEV versus LLMs: Accuracy, Cost and Calibration on Seven Political Science Replications](https://www.matthewdigiuseppe.com/papers/jev-versus-llms-accuracy-cost.md): Denney, S., & DiGiuseppe, M. (2026). Full text.
 - [Ad Machina: Partisanship and Support for Delegating Government Decisions to Autonomous Algorithms](https://www.matthewdigiuseppe.com/papers/ad-machina-partisanship-support-delegating.md): DiGiuseppe, M., Paula, K., & Rommel, T. (2025). Full text.
 - [External Threats and Support for International Cooperation](https://www.matthewdigiuseppe.com/papers/external-threats-support-international-cooperation.md): DiGiuseppe, M., Becker, J., Jee, H., & Kim, T.
+- [Mass Attitudes on the Efficiency-Sovereignty Trade-Off in Climate Policy](https://www.matthewdigiuseppe.com/papers/mass-attitudes-efficiency-sovereignty-trade.md): Collewet, M., DiGiuseppe, M., Kantorowicz, J., & Vrijburg, H. (2026). Leiden University Department of Economics Research Memorandum 2026.05. Full text.
 - [LLM-Based Measurement of Latent Attributes in Trade Data](https://www.matthewdigiuseppe.com/papers/llm-based-measurement-latent-attributes.md): DiGiuseppe, M., Fu, X., & Flynn, M. (2026). Full text.
 
 ## Published articles
